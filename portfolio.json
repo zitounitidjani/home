@@ -106,7 +106,7 @@
     "primaryColor": "#15803d",
     "fontSet": "system",
     "background": "glow",
-    "colorMode": "dark",
+    "colorMode": "light",
     "surfaceRadius": "rounded",
     "density": "comfortable",
     "showNav": true,
@@ -114,5 +114,5 @@
     "siteLanguage": "en",
     "showBuiltWithBadge": true
   },
-  "updatedAt": "2026-12-19T00:48:15.464Z"
+  "updatedAt": "2026-12-19T00:55:03.209Z"
 }
