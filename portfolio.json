@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 3,
+  "personal": {
+    "name": "Karim Benali",
+    "title": "Full-Stack Software Engineer",
+    "availability": "Open to engineering roles",
+    "showGithubStats": true,
+    "photoUrl": "",
+    "photoX": 50,
+    "photoY": 50,
+    "photoZoom": 1,
+    "bio": "I design and ship **reliable web applications** and developer tools using TypeScript, React, and Python. Focused on clean architecture, fast interfaces, and measurable product impact.",
+    "email": "karim@example.com",
+    "location": "Algiers / Remote",
+    "linkedin": "https://linkedin.com/in/karim-dev",
+    "github": "https://github.com/karim-dev",
+    "otherLinks": []
+  },
+  "education": [],
+  "experience": [
+    {
+      "id": "exp-3cb84fd6-ba2b-47be-ab0c-014a8261e33c",
+      "role": "Software Engineer",
+      "organization": "CloudScale Systems",
+      "period": "2024 – Present",
+      "description": "Led frontend performance optimization (-42% LCP) and built real-time analytics dashboards."
+    }
+  ],
+  "skills": [
+    {
+      "id": "sk-7bfb1adf-67cc-4f46-80d9-030d5a4b3dfd",
+      "name": "TypeScript",
+      "proficiency": "Expert"
+    },
+    {
+      "id": "sk-0dfc2584-3906-4a6b-a539-d0be4204ebeb",
+      "name": "React",
+      "proficiency": "Expert"
+    },
+    {
+      "id": "sk-d3a89b68-120a-4499-a958-01d15a22f76f",
+      "name": "Python / Django",
+      "proficiency": "Advanced"
+    },
+    {
+      "id": "sk-9ba1b61f-5858-4222-86d9-75ed82fc9b00",
+      "name": "PostgreSQL",
+      "proficiency": "Advanced"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-7646c242-b51e-4ef9-8358-876959d2d3b9",
+      "title": "PulseAPI Monitor",
+      "description": "Lightweight uptime and latency telemetry service handling 50k+ daily webhook checks.",
+      "links": [
+        {
+          "id": "lnk-37e26320-a1bb-4351-82ba-e01b6d7cf7ea",
+          "label": "GitHub",
+          "url": "https://github.com/example/pulse-api"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "TypeScript",
+        "Node.js",
+        "Redis"
+      ],
+      "startDate": "2025",
+      "endDate": "2026",
+      "featured": true
+    }
+  ],
+  "publications": [],
+  "certifications": [],
+  "awards": [],
+  "customSections": [],
+  "visibility": {
+    "hero": true,
+    "about": true,
+    "education": true,
+    "experience": true,
+    "skills": true,
+    "projects": true,
+    "publications": true,
+    "certifications": true,
+    "awards": true,
+    "custom": true,
+    "contact": true
+  },
+  "sectionOrder": [
+    "about",
+    "education",
+    "experience",
+    "skills",
+    "projects",
+    "publications",
+    "certifications",
+    "awards",
+    "custom",
+    "contact"
+  ],
+  "sectionTitles": {},
+  "theme": {
+    "template": "creative",
+    "primaryColor": "#15803d",
+    "fontSet": "system",
+    "background": "glow",
+    "colorMode": "dark",
+    "surfaceRadius": "rounded",
+    "density": "comfortable",
+    "showNav": true,
+    "heroStyle": "classic",
+    "siteLanguage": "en",
+    "showBuiltWithBadge": true
+  },
+  "updatedAt": "2026-12-19T00:48:15.464Z"
+}
